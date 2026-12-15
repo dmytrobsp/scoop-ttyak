@@ -1,5 +1,5 @@
 {
-    "version": "0.12.3",
+    "version": "0.13.0",
     "description": "Slack client for the terminal: threads, images, notifications, search and huddles with audio",
     "homepage": "https://ttyak.sh/",
     "license": "MIT|Apache-2.0",
@@ -7,8 +7,8 @@
         "'scoop uninstall ttyak' also deletes your ttyak data (settings, sign-ins, drafts, caches), as 'ttyak purge' does.",
         "'scoop update ttyak' keeps it."
     ],
-    "url": "https://github.com/dmytrobsp/ttyak/releases/download/v0.12.3/ttyak-0.12.3-x86_64-windows.zip",
-    "hash": "12fc5067950fd795e8f3854def3656a4f1c141421934a8d3eb53edb821da83df",
+    "url": "https://github.com/dmytrobsp/ttyak/releases/download/v0.13.0/ttyak-0.13.0-x86_64-windows.zip",
+    "hash": "db66ff895ac30edab1d01ce3a6a3a81e727ac8a786122873435312bd7cf083f0",
     "bin": "ttyak.exe",
     "uninstaller": {
         "script": [
